@@ -1,0 +1,1017 @@
+> Task :gradle-plugin:settings-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :gradle-plugin:shared:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:shared:compileJava NO-SOURCE
+> Task :gradle-plugin:shared:processResources NO-SOURCE
+> Task :gradle-plugin:shared:classes UP-TO-DATE
+> Task :gradle-plugin:shared:jar UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:settings-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:settings-plugin:jar UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-dev-launcher-gradle-plugin:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :expo-module-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :expo-module-gradle-plugin:processResources UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:compileJava NO-SOURCE
+> Task :gradle-plugin:react-native-gradle-plugin:pluginDescriptors UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:processResources UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:classes UP-TO-DATE
+> Task :gradle-plugin:react-native-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:compileKotlin UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-dev-launcher-gradle-plugin:classes UP-TO-DATE
+> Task :expo-module-gradle-plugin:compileJava NO-SOURCE
+> Task :expo-module-gradle-plugin:classes UP-TO-DATE
+> Task :expo-dev-launcher-gradle-plugin:jar UP-TO-DATE
+> Task :expo-module-gradle-plugin:jar UP-TO-DATE
+
+> Configure project :app
+ ℹ️  [33mApplying gradle plugin[0m '[32mexpo-dev-launcher-gradle-plugin[0m' (expo-dev-launcher@6.0.20)
+
+> Configure project :expo
+
+Using expo modules
+  - [32mexpo-application[0m (7.0.8)
+  - [32mexpo-asset[0m (12.0.12)
+  - [32mexpo-camera[0m (17.0.10)
+  - [32mexpo-clipboard[0m (8.0.8)
+  - [32mexpo-constants[0m (18.0.13)
+  - [32mexpo-dev-client[0m (6.0.20)
+  - [32mexpo-dev-launcher[0m (6.0.20)
+  - [32mexpo-dev-menu[0m (7.0.18)
+  - [32mexpo-device[0m (8.0.10)
+  - [32mexpo-file-system[0m (19.0.21)
+  - [32mexpo-font[0m (14.0.11)
+  - [32mexpo-image[0m (3.0.11)
+  - [32mexpo-json-utils[0m (0.15.0)
+  - [32mexpo-keep-awake[0m (15.0.8)
+  - [32mexpo-linear-gradient[0m (15.0.8)
+  - [32mexpo-location[0m (19.0.8)
+  - [32mexpo-manifests[0m (1.0.10)
+  - [32mexpo-modules-core[0m (3.0.29)
+  - [32mexpo-notifications[0m (0.32.16)
+  - [32mexpo-sharing[0m (14.0.8)
+  - [32mexpo-sqlite[0m (16.0.10)
+
+
+> Configure project :notifee_react-native
+:notifee_react-native @notifee/react-native found at /Users/jj/Downloads/carelysis/node_modules/@notifee/react-native
+:notifee_react-native package.json found at /Users/jj/Downloads/carelysis/node_modules/@notifee/react-native/package.json
+:notifee_react-native:version set from package.json: 9.1.8 (9,1,8 - 9001008)
+:notifee_react-native:android.compileSdk using custom value: 35
+:notifee_react-native:android.targetSdk using custom value: 35
+:notifee_react-native:android.minSdk using custom value: 24
+:notifee_react-native:reactNativeAndroidDir /Users/jj/Downloads/carelysis/node_modules/react-native
+
+> Configure project :react-native-reanimated
+Android gradle plugin: 8.11.0
+Gradle: 8.13
+
+> Task :react-native-reanimated:assertLatestReactNativeWithNewArchitectureTask SKIPPED
+> Task :react-native-reanimated:assertMinimalReactNativeVersionTask SKIPPED
+> Task :react-native-reanimated:generateCodegenSchemaFromJavaScript UP-TO-DATE
+> Task :react-native-reanimated:generateCodegenArtifactsFromSchema UP-TO-DATE
+> Task :react-native-reanimated:prepareReanimatedHeadersForPrefabs UP-TO-DATE
+> Task :react-native-reanimated:prepareWorkletsHeadersForPrefabs UP-TO-DATE
+> Task :react-native-reanimated:preBuild UP-TO-DATE
+> Task :react-native-reanimated:preDebugBuild UP-TO-DATE
+> Task :react-native-reanimated:configureCMakeDebug[arm64-v8a]
+
+> Task :react-native-reanimated:buildCMakeDebug[arm64-v8a]
+C/C++: ninja: Entering directory `/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/.cxx/Debug/6ft5szz2/arm64-v8a'
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:12:23: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    12 |     const ShadowNode::Shared &shadowNode,
+C/C++:       |                       ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: 3 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:2:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.h:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:2:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.h:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:34:23: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:    34 |   if (tag != mutation.parentShadowView.tag) {
+C/C++:       |              ~~~~~~~~ ^
+C/C++: 3 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+C/C++:    24 |       double mountTime) noexcept override;
+C/C++:       |                                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+C/C++:    27 |   virtual void shadowTreeDidMount(
+C/C++:       |                ^
+C/C++: 3 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp:10:13: error: 'Unshared' is deprecated: Use std::shared_ptr<ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    10 | ShadowNode::Unshared cloneShadowTreeWithNewPropsRecursive(
+C/C++:       |             ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:42:20: note: 'Unshared' has been explicitly marked deprecated here
+C/C++:    42 |   using Unshared [[deprecated("Use std::shared_ptr<ShadowNode> instead")]] =
+C/C++:       |                    ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp:40:37: error: 'ListOfShared' is deprecated: Use std::vector<std::shared_ptr<const ShadowNode>> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    40 |        std::make_shared<ShadowNode::ListOfShared>(children),
+C/C++:       |                                     ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:45:24: note: 'ListOfShared' has been explicitly marked deprecated here
+C/C++:    45 |   using ListOfShared [[deprecated(
+C/C++:       |                        ^
+C/C++: 2 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedCommitHook.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedCommitHook.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: 2 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+C/C++:    24 |       double mountTime) noexcept override;
+C/C++:       |                                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+C/C++:    27 |   virtual void shadowTreeDidMount(
+C/C++:       |                ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   145 |       const ShadowNode::Shared &shadowNode);
+C/C++:       |                         ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+C/C++:       |                                     ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: 5 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.h:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+C/C++:    24 |       double mountTime) noexcept override;
+C/C++:       |                                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+C/C++:    27 |   virtual void shadowTreeDidMount(
+C/C++:       |                ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   145 |       const ShadowNode::Shared &shadowNode);
+C/C++:       |                         ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+C/C++:       |                                     ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:75:41: error: no member named 'rawProps' in 'facebook::react::Props'
+C/C++:    75 |       layoutAnimation.finalView->props->rawProps, (folly::dynamic)*rawProps));
+C/C++:       |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:156:33: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   156 |       auto parentTag = mutation.parentShadowView.tag;
+C/C++:       |                        ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:290:43: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   290 |         if (nodeForTag_.contains(mutation.parentShadowView.tag)) {
+C/C++:       |                                  ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:291:32: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   291 |           nodeForTag_[mutation.parentShadowView.tag]->applyMutationToIndices(
+C/C++:       |                       ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:300:28: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   300 |                   mutation.parentShadowView,
+C/C++:       |                   ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:311:24: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   311 |               mutation.parentShadowView, oldView, mutation.index));
+C/C++:       |               ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:331:61: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   331 |             mutation.newChildShadowView, *newView, mutation.parentShadowView));
+C/C++:       |                                                    ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:559:38: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   559 |   if (!nodeForTag_.contains(mutation.parentShadowView.tag)) {
+C/C++:       |                             ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:563:38: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   563 |   auto parent = nodeForTag_[mutation.parentShadowView.tag];
+C/C++:       |                             ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:609:59: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   609 |   auto parentView = std::make_shared<ShadowView>(mutation.parentShadowView);
+C/C++:       |                                                  ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:622:55: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   622 |   auto parent = std::make_shared<ShadowView>(mutation.parentShadowView);
+C/C++:       |                                              ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:789:16: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   789 |   if (mutation.parentShadowView.tag == surfaceId) {
+C/C++:       |       ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:792:18: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   792 |         mutation.parentShadowView.layoutMetrics.frame.size.width,
+C/C++:       |         ~~~~~~~~ ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:793:18: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+C/C++:   793 |         mutation.parentShadowView.layoutMetrics.frame.size.height);
+C/C++:       |         ~~~~~~~~ ^
+C/C++: 19 errors generated.
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:    49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+C/C++:       |                                                 ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+C/C++:    24 |       double mountTime) noexcept override;
+C/C++:       |                                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+C/C++:    27 |   virtual void shadowTreeDidMount(
+C/C++:       |                ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   145 |       const ShadowNode::Shared &shadowNode);
+C/C++:       |                         ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+C/C++:       |                                     ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:322:23: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   322 |     const ShadowNode::Shared &shadowNode) {
+C/C++:       |                       ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:371:31: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+C/C++:   371 |   const auto shadowNodeList = shadowNodeFromValue(rnRuntime, shadowNodeWrapper);
+C/C++:       |                               ^~~~~~~~~~~~~~~~~~~
+C/C++:       |                               shadowNodeListFromValue
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+C/C++:    54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+C/C++:       |                                                ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:658:27: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+C/C++:   658 |     auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeWrapper);
+C/C++:       |                           ^~~~~~~~~~~~~~~~~~~
+C/C++:       |                           shadowNodeListFromValue
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+C/C++:    54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+C/C++:       |                                                ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:806:25: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+C/C++:   806 |   auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeValue);
+C/C++:       |                         ^~~~~~~~~~~~~~~~~~~
+C/C++:       |                         shadowNodeListFromValue
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+C/C++:    54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+C/C++:       |                                                ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:807:15: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+C/C++:   807 |   ShadowNode::Shared shadowNode = (shadowNodeList && !shadowNodeList->empty())
+C/C++:       |               ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+C/C++:    36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+C/C++:       |                  ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:825:31: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+C/C++:   825 |   const auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeWrapper);
+C/C++:       |                               ^~~~~~~~~~~~~~~~~~~
+C/C++:       |                               shadowNodeListFromValue
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+C/C++:    54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+C/C++:       |                                                ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:843:25: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+C/C++:   843 |   auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeValue);
+C/C++:       |                         ^~~~~~~~~~~~~~~~~~~
+C/C++:       |                         shadowNodeListFromValue
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+C/C++:    54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+C/C++:       |                                                ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+C/C++: In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:67:7: error: field type 'reanimated::ReanimatedMountHook' is an abstract class
+C/C++:    67 |   _Tp __value_;
+C/C++:       |       ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:97:75: note: in instantiation of template class 'std::__compressed_pair_elem<reanimated::ReanimatedMountHook, 1>' requested here
+C/C++:    97 | class __compressed_pair : private __compressed_pair_elem<_T1, 0>, private __compressed_pair_elem<_T2, 1> {
+C/C++:       |                                                                           ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:303:10: note: in instantiation of template class 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>' requested here
+C/C++:   303 |   struct _ALIGNAS_TYPE(_CompressedPair) _Storage {
+C/C++:       |          ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__config:558:30: note: expanded from macro '_ALIGNAS_TYPE'
+C/C++:   558 | #    define _ALIGNAS_TYPE(x) alignas(x)
+C/C++:       |                              ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:322:17: note: in instantiation of member class 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage' requested here
+C/C++:   322 |   static_assert(_LIBCPP_ALIGNOF(_Storage) == _LIBCPP_ALIGNOF(_CompressedPair), "");
+C/C++:       |                 ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__config:557:34: note: expanded from macro '_LIBCPP_ALIGNOF'
+C/C++:   557 | #    define _LIBCPP_ALIGNOF(_Tp) alignof(_Tp)
+C/C++:       |                                  ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of template class 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>' requested here
+C/C++:   818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+C/C++:       |                                                   ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+C/C++:       |               ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+C/C++:       |            ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: unimplemented pure virtual method 'shadowTreeDidMount' in 'ReanimatedMountHook'
+C/C++:    27 |   virtual void shadowTreeDidMount(
+C/C++:       |                ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+C/C++: In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:24:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/allocation_guard.h:15:
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/allocator_traits.h:305:5: error: no matching function for call to '__construct_at'
+C/C++:   305 |     std::__construct_at(__p, std::forward<_Args>(__args)...);
+C/C++:       |     ^~~~~~~~~~~~~~~~~~~
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:262:33: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<reanimated::ReanimatedMountHook>>::construct<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void, void>' requested here
+C/C++:   262 |     allocator_traits<_TpAlloc>::construct(__tmp, __get_elem(), std::forward<_Args>(__args)...);
+C/C++:       |                                 ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of function template specialization 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__shared_ptr_emplace<std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, std::allocator<reanimated::ReanimatedMountHook>, 0>' requested here
+C/C++:   818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+C/C++:       |                                                   ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+C/C++:       |               ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+C/C++:       |            ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/construct_at.h:47:46: note: candidate template ignored: substitution failure [with _Tp = reanimated::ReanimatedMountHook, _Args = <std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &>]: allocating an object of abstract class type 'reanimated::ReanimatedMountHook'
+C/C++:    46 | template <class _Tp, class... _Args, class = decltype(::new(std::declval<void*>()) _Tp(std::declval<_Args>()...))>
+C/C++:       |                                                                                    ~~~
+C/C++:    47 | _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR _Tp* __construct_at(_Tp* __location, _Args&&... __args) {
+C/C++:       |                                              ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+C/C++: In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:146:12: error: static_cast from '__compressed_pair<allocator<ReanimatedMountHook>, ReanimatedMountHook> *' to '_Base1 *' (aka '__compressed_pair_elem<std::allocator<reanimated::ReanimatedMountHook>, 0> *'), which are not related by inheritance, is not allowed
+C/C++:   146 |     return static_cast<_Base1*>(__pair);
+C/C++:       |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:310:68: note: in instantiation of member function 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>::__get_first_base' requested here
+C/C++:   310 |       typename _CompressedPair::_Base1* __first = _CompressedPair::__get_first_base(__as_pair);
+C/C++:       |                                                                    ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:306:75: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::__get_alloc' requested here
+C/C++:   306 |     _LIBCPP_HIDE_FROM_ABI explicit _Storage(_Alloc&& __a) { ::new ((void*)__get_alloc()) _Alloc(std::move(__a)); }
+C/C++:       |                                                                           ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:259:88: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::_Storage' requested here
+C/C++:   259 |   _LIBCPP_HIDE_FROM_ABI explicit __shared_ptr_emplace(_Alloc __a, _Args&&... __args) : __storage_(std::move(__a)) {
+C/C++:       |                                                                                        ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of function template specialization 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__shared_ptr_emplace<std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, std::allocator<reanimated::ReanimatedMountHook>, 0>' requested here
+C/C++:   818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+C/C++:       |                                                   ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+C/C++:       |               ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+C/C++:       |            ^
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+C/C++: In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+C/C++: In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+C/C++: In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:149:12: error: static_cast from '__compressed_pair<allocator<ReanimatedMountHook>, ReanimatedMountHook> *' to '_Base2 *' (aka '__compressed_pair_elem<reanimated::ReanimatedMountHook, 1> *'), which are not related by inheritance, is not allowed
+C/C++:   149 |     return static_cast<_Base2*>(__pair);
+C/C++:       |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:316:69: note: in instantiation of member function 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>::__get_second_base' requested here
+C/C++:   316 |       typename _CompressedPair::_Base2* __second = _CompressedPair::__get_second_base(__as_pair);
+C/C++:       |                                                                     ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:267:73: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::__get_elem' requested here
+C/C++:   267 |   _LIBCPP_HIDE_FROM_ABI _Tp* __get_elem() _NOEXCEPT { return __storage_.__get_elem(); }
+C/C++:       |                                                                         ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:821:26: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__get_elem' requested here
+C/C++:   821 |       (*__control_block).__get_elem(), std::addressof(*__control_block));
+C/C++:       |                          ^
+C/C++: /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+C/C++:       |               ^
+C/C++: /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+C/C++:   895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+C/C++:       |            ^
+C/C++: 16 errors generated.
+
+> Task :react-native-reanimated:buildCMakeDebug[arm64-v8a] FAILED
+
+[Incubating] Problems report is available at: file:///Users/jj/Downloads/carelysis/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':react-native-reanimated:buildCMakeDebug[arm64-v8a]'.
+> com.android.ide.common.process.ProcessException: ninja: Entering directory `/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/.cxx/Debug/6ft5szz2/arm64-v8a'
+  [0/2] Re-checking globbed directories...
+  [1/19] Linking CXX shared library ../../../../build/intermediates/cxx/Debug/6ft5szz2/obj/arm64-v8a/libworklets.so
+  [2/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/ReanimatedWorkletRuntimeDecorator.cpp.o
+  [3/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Tools/FeaturesConfig.cpp.o
+  [4/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/PropsRegistry.cpp:12:23: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     12 |     const ShadowNode::Shared &shadowNode,
+        |                       ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  3 errors generated.
+  [5/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/UIRuntimeDecorator.cpp.o
+  [6/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:2:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.h:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:2:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.h:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsUtils.cpp:34:23: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+     34 |   if (tag != mutation.parentShadowView.tag) {
+        |              ~~~~~~~~ ^
+  3 errors generated.
+  [7/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedMountHook.cpp:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+     24 |       double mountTime) noexcept override;
+        |                                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+     27 |   virtual void shadowTreeDidMount(
+        |                ^
+  3 errors generated.
+  [8/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp:10:13: error: 'Unshared' is deprecated: Use std::shared_ptr<ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     10 | ShadowNode::Unshared cloneShadowTreeWithNewPropsRecursive(
+        |             ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:42:20: note: 'Unshared' has been explicitly marked deprecated here
+     42 |   using Unshared [[deprecated("Use std::shared_ptr<ShadowNode> instead")]] =
+        |                    ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ShadowTreeCloner.cpp:40:37: error: 'ListOfShared' is deprecated: Use std::vector<std::shared_ptr<const ShadowNode>> instead [-Werror,-Wdeprecated-declarations]
+     40 |        std::make_shared<ShadowNode::ListOfShared>(children),
+        |                                     ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:45:24: note: 'ListOfShared' has been explicitly marked deprecated here
+     45 |   using ListOfShared [[deprecated(
+        |                        ^
+  2 errors generated.
+  [9/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedCommitHook.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/Fabric/ReanimatedCommitHook.cpp:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedCommitHook.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  2 errors generated.
+  [10/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+     24 |       double mountTime) noexcept override;
+        |                                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+     27 |   virtual void shadowTreeDidMount(
+        |                ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    145 |       const ShadowNode::Shared &shadowNode);
+        |                         ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/RuntimeDecorators/RNRuntimeDecorator.h:3:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+        |                                     ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  5 errors generated.
+  [11/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.h:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+     24 |       double mountTime) noexcept override;
+        |                                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+     27 |   virtual void shadowTreeDidMount(
+        |                ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    145 |       const ShadowNode::Shared &shadowNode);
+        |                         ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:4:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+        |                                     ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:75:41: error: no member named 'rawProps' in 'facebook::react::Props'
+     75 |       layoutAnimation.finalView->props->rawProps, (folly::dynamic)*rawProps));
+        |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:156:33: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    156 |       auto parentTag = mutation.parentShadowView.tag;
+        |                        ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:290:43: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    290 |         if (nodeForTag_.contains(mutation.parentShadowView.tag)) {
+        |                                  ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:291:32: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    291 |           nodeForTag_[mutation.parentShadowView.tag]->applyMutationToIndices(
+        |                       ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:300:28: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    300 |                   mutation.parentShadowView,
+        |                   ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:311:24: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    311 |               mutation.parentShadowView, oldView, mutation.index));
+        |               ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:331:61: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    331 |             mutation.newChildShadowView, *newView, mutation.parentShadowView));
+        |                                                    ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:559:38: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    559 |   if (!nodeForTag_.contains(mutation.parentShadowView.tag)) {
+        |                             ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:563:38: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    563 |   auto parent = nodeForTag_[mutation.parentShadowView.tag];
+        |                             ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:609:59: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    609 |   auto parentView = std::make_shared<ShadowView>(mutation.parentShadowView);
+        |                                                  ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:622:55: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    622 |   auto parent = std::make_shared<ShadowView>(mutation.parentShadowView);
+        |                                              ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:789:16: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    789 |   if (mutation.parentShadowView.tag == surfaceId) {
+        |       ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:792:18: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    792 |         mutation.parentShadowView.layoutMetrics.frame.size.width,
+        |         ~~~~~~~~ ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/LayoutAnimations/LayoutAnimationsProxy.cpp:793:18: error: no member named 'parentShadowView' in 'facebook::react::ShadowViewMutation'
+    793 |         mutation.parentShadowView.layoutMetrics.frame.size.height);
+        |         ~~~~~~~~ ^
+  19 errors generated.
+  [12/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/android/AndroidUIScheduler.cpp.o
+  [13/19] Building CXX object src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o
+  FAILED: src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o 
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ --target=aarch64-none-linux-android24 --sysroot=/Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot -Dreanimated_EXPORTS -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/src/main/cpp -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactAndroid/src/main/jni/react/turbomodule -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/callinvoker -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/runtimeexecutor -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/yoga -I/Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/graphics/platform/cxx -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include -isystem /Users/jj/.gradle/caches/8.13/transforms/d0d60c29af5bccb93a39c03de2db8ca3/transformed/fbjni-0.7.0/prefab/modules/fbjni/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/reactnative/include -isystem /Users/jj/.gradle/caches/8.13/transforms/af731f9d4f18d5785a2ad90c001fde6e/transformed/hermes-android-0.81.5-debug/prefab/modules/libhermes/include -isystem /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/hermestooling/include -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -Wformat -Werror=format-security   -DREACT_NATIVE_MINOR_VERSION=81 -DREANIMATED_VERSION=3.16.7 -DHERMES_ENABLE_DEBUGGER=1 -fexceptions -fno-omit-frame-pointer -frtti -fstack-protector-all -std=c++20 -Wall -Werror -DRCT_NEW_ARCH_ENABLED -DJS_RUNTIME_HERMES=1 -fno-limit-debug-info  -fPIC -DFOLLY_NO_CONFIG=1 -DFOLLY_HAVE_CLOCK_GETTIME=1 -DFOLLY_USE_LIBCPP=1 -DFOLLY_CFG_NO_COROUTINES=1 -DFOLLY_MOBILE=1 -DFOLLY_HAVE_RECVMMSG=1 -DFOLLY_HAVE_PTHREAD=1 -DFOLLY_HAVE_XSI_STRERROR_R=1 -std=gnu++20 -MD -MT src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o -MF src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o.d -o src/main/cpp/reanimated/CMakeFiles/reanimated.dir/Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp.o -c /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:20:33: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     20 |   void update(const ShadowNode::Shared &shadowNode, folly::dynamic &&props);
+        |                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:10:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/PropsRegistry.h:49:49: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+     49 |   std::unordered_map<Tag, std::pair<ShadowNode::Shared, folly::dynamic>> map_;
+        |                                                 ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:12:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Fabric/ReanimatedMountHook.h:24:34: error: non-virtual member function marked 'override' hides virtual member function
+     24 |       double mountTime) noexcept override;
+        |                                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: hidden overloaded virtual function 'facebook::react::UIManagerMountHook::shadowTreeDidMount' declared here: type mismatch at 2nd parameter ('HighResTimeStamp' vs 'double')
+     27 |   virtual void shadowTreeDidMount(
+        |                ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:145:25: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    145 |       const ShadowNode::Shared &shadowNode);
+        |                         ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:225:37: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    225 |   std::vector<std::pair<ShadowNode::Shared, std::unique_ptr<jsi::Value>>>
+        |                                     ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:322:23: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    322 |     const ShadowNode::Shared &shadowNode) {
+        |                       ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:371:31: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+    371 |   const auto shadowNodeList = shadowNodeFromValue(rnRuntime, shadowNodeWrapper);
+        |                               ^~~~~~~~~~~~~~~~~~~
+        |                               shadowNodeListFromValue
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+     54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+        |                                                ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:658:27: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+    658 |     auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeWrapper);
+        |                           ^~~~~~~~~~~~~~~~~~~
+        |                           shadowNodeListFromValue
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+     54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+        |                                                ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:806:25: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+    806 |   auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeValue);
+        |                         ^~~~~~~~~~~~~~~~~~~
+        |                         shadowNodeListFromValue
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+     54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+        |                                                ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:807:15: error: 'Shared' is deprecated: Use std::shared_ptr<const ShadowNode> instead [-Werror,-Wdeprecated-declarations]
+    807 |   ShadowNode::Shared shadowNode = (shadowNodeList && !shadowNodeList->empty())
+        |               ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/core/ShadowNode.h:36:18: note: 'Shared' has been explicitly marked deprecated here
+     36 |   using Shared [[deprecated("Use std::shared_ptr<const ShadowNode> instead")]] =
+        |                  ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:825:31: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+    825 |   const auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeWrapper);
+        |                               ^~~~~~~~~~~~~~~~~~~
+        |                               shadowNodeListFromValue
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+     54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+        |                                                ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:843:25: error: use of undeclared identifier 'shadowNodeFromValue'; did you mean 'shadowNodeListFromValue'?
+    843 |   auto shadowNodeList = shadowNodeFromValue(rt, shadowNodeValue);
+        |                         ^~~~~~~~~~~~~~~~~~~
+        |                         shadowNodeListFromValue
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/primitives.h:54:48: note: 'shadowNodeListFromValue' declared here
+     54 | inline static ShadowNode::UnsharedListOfShared shadowNodeListFromValue(
+        |                                                ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+  In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:67:7: error: field type 'reanimated::ReanimatedMountHook' is an abstract class
+     67 |   _Tp __value_;
+        |       ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:97:75: note: in instantiation of template class 'std::__compressed_pair_elem<reanimated::ReanimatedMountHook, 1>' requested here
+     97 | class __compressed_pair : private __compressed_pair_elem<_T1, 0>, private __compressed_pair_elem<_T2, 1> {
+        |                                                                           ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:303:10: note: in instantiation of template class 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>' requested here
+    303 |   struct _ALIGNAS_TYPE(_CompressedPair) _Storage {
+        |          ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__config:558:30: note: expanded from macro '_ALIGNAS_TYPE'
+    558 | #    define _ALIGNAS_TYPE(x) alignas(x)
+        |                              ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:322:17: note: in instantiation of member class 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage' requested here
+    322 |   static_assert(_LIBCPP_ALIGNOF(_Storage) == _LIBCPP_ALIGNOF(_CompressedPair), "");
+        |                 ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__config:557:34: note: expanded from macro '_LIBCPP_ALIGNOF'
+    557 | #    define _LIBCPP_ALIGNOF(_Tp) alignof(_Tp)
+        |                                  ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of template class 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>' requested here
+    818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+        |                                                   ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+        |               ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+        |            ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native/ReactCommon/react/renderer/uimanager/UIManagerMountHook.h:27:16: note: unimplemented pure virtual method 'shadowTreeDidMount' in 'ReanimatedMountHook'
+     27 |   virtual void shadowTreeDidMount(
+        |                ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+  In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:24:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/allocation_guard.h:15:
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/allocator_traits.h:305:5: error: no matching function for call to '__construct_at'
+    305 |     std::__construct_at(__p, std::forward<_Args>(__args)...);
+        |     ^~~~~~~~~~~~~~~~~~~
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:262:33: note: in instantiation of function template specialization 'std::allocator_traits<std::allocator<reanimated::ReanimatedMountHook>>::construct<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void, void>' requested here
+    262 |     allocator_traits<_TpAlloc>::construct(__tmp, __get_elem(), std::forward<_Args>(__args)...);
+        |                                 ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of function template specialization 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__shared_ptr_emplace<std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, std::allocator<reanimated::ReanimatedMountHook>, 0>' requested here
+    818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+        |                                                   ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+        |               ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+        |            ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/construct_at.h:47:46: note: candidate template ignored: substitution failure [with _Tp = reanimated::ReanimatedMountHook, _Args = <std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &>]: allocating an object of abstract class type 'reanimated::ReanimatedMountHook'
+     46 | template <class _Tp, class... _Args, class = decltype(::new(std::declval<void*>()) _Tp(std::declval<_Args>()...))>
+        |                                                                                    ~~~
+     47 | _LIBCPP_HIDE_FROM_ABI _LIBCPP_CONSTEXPR _Tp* __construct_at(_Tp* __location, _Args&&... __args) {
+        |                                              ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+  In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:146:12: error: static_cast from '__compressed_pair<allocator<ReanimatedMountHook>, ReanimatedMountHook> *' to '_Base1 *' (aka '__compressed_pair_elem<std::allocator<reanimated::ReanimatedMountHook>, 0> *'), which are not related by inheritance, is not allowed
+    146 |     return static_cast<_Base1*>(__pair);
+        |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:310:68: note: in instantiation of member function 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>::__get_first_base' requested here
+    310 |       typename _CompressedPair::_Base1* __first = _CompressedPair::__get_first_base(__as_pair);
+        |                                                                    ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:306:75: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::__get_alloc' requested here
+    306 |     _LIBCPP_HIDE_FROM_ABI explicit _Storage(_Alloc&& __a) { ::new ((void*)__get_alloc()) _Alloc(std::move(__a)); }
+        |                                                                           ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:259:88: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::_Storage' requested here
+    259 |   _LIBCPP_HIDE_FROM_ABI explicit __shared_ptr_emplace(_Alloc __a, _Args&&... __args) : __storage_(std::move(__a)) {
+        |                                                                                        ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:818:51: note: in instantiation of function template specialization 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__shared_ptr_emplace<std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, std::allocator<reanimated::ReanimatedMountHook>, 0>' requested here
+    818 |   ::new ((void*)std::addressof(*__guard.__get())) _ControlBlock(__a, std::forward<_Args>(__args)...);
+        |                                                   ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+        |               ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+        |            ^
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:1:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/NativeModules/NativeReanimatedModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/AnimatedSensor/AnimatedSensorModule.h:3:
+  In file included from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/../Common/cpp/reanimated/Tools/PlatformDepMethodsHolder.h:3:
+  In file included from /Users/jj/.gradle/caches/8.13/transforms/ad2186de3a25c98432b929cf0c88474f/transformed/react-android-0.81.5-debug/prefab/modules/jsi/include/jsi/jsi.h:13:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/functional:526:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__functional/boyer_moore_searcher.h:22:
+  In file included from /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:29:
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/compressed_pair.h:149:12: error: static_cast from '__compressed_pair<allocator<ReanimatedMountHook>, ReanimatedMountHook> *' to '_Base2 *' (aka '__compressed_pair_elem<reanimated::ReanimatedMountHook, 1> *'), which are not related by inheritance, is not allowed
+    149 |     return static_cast<_Base2*>(__pair);
+        |            ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:316:69: note: in instantiation of member function 'std::__compressed_pair<std::allocator<reanimated::ReanimatedMountHook>, reanimated::ReanimatedMountHook>::__get_second_base' requested here
+    316 |       typename _CompressedPair::_Base2* __second = _CompressedPair::__get_second_base(__as_pair);
+        |                                                                     ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:267:73: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::_Storage::__get_elem' requested here
+    267 |   _LIBCPP_HIDE_FROM_ABI _Tp* __get_elem() _NOEXCEPT { return __storage_.__get_elem(); }
+        |                                                                         ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:821:26: note: in instantiation of member function 'std::__shared_ptr_emplace<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>>::__get_elem' requested here
+    821 |       (*__control_block).__get_elem(), std::addressof(*__control_block));
+        |                          ^
+  /Users/jj/Library/Android/sdk/ndk/27.1.12297006/toolchains/llvm/prebuilt/darwin-x86_64/sysroot/usr/include/c++/v1/__memory/shared_ptr.h:826:15: note: in instantiation of function template specialization 'std::allocate_shared<reanimated::ReanimatedMountHook, std::allocator<reanimated::ReanimatedMountHook>, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    826 |   return std::allocate_shared<_Tp>(allocator<_Tp>(), std::forward<_Args>(__args)...);
+        |               ^
+  /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/Common/cpp/reanimated/NativeModules/NativeReanimatedModule.cpp:895:12: note: in instantiation of function template specialization 'std::make_shared<reanimated::ReanimatedMountHook, std::shared_ptr<reanimated::PropsRegistry> &, std::shared_ptr<facebook::react::UIManager> &, void>' requested here
+    895 |       std::make_shared<ReanimatedMountHook>(propsRegistry_, uiManager_);
+        |            ^
+  16 errors generated.
+  ninja: build stopped: subcommand failed.
+  
+  C++ build system [build] failed while executing:
+      /Users/jj/Library/Android/sdk/cmake/3.22.1/bin/ninja \
+        -C \
+        /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android/.cxx/Debug/6ft5szz2/arm64-v8a \
+        reanimated \
+        worklets
+    from /Users/jj/Downloads/carelysis/node_modules/react-native-reanimated/android
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.13/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 12s
+24 actionable tasks: 2 executed, 22 up-to-date

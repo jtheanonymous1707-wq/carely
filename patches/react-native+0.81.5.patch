@@ -1,0 +1,17 @@
+diff --git a/node_modules/react-native/.DS_Store b/node_modules/react-native/.DS_Store
+new file mode 100644
+index 0000000..949b6ef
+Binary files /dev/null and b/node_modules/react-native/.DS_Store differ
+diff --git a/node_modules/react-native/scripts/cocoapods/new_architecture.rb b/node_modules/react-native/scripts/cocoapods/new_architecture.rb
+index 7d8f8e6..fcbe158 100644
+--- a/node_modules/react-native/scripts/cocoapods/new_architecture.rb
++++ b/node_modules/react-native/scripts/cocoapods/new_architecture.rb
+@@ -45,7 +45,7 @@ class NewArchitectureHelper
+ 
+     def self.computeFlags(is_new_arch_enabled)
+         new_arch_flag = is_new_arch_enabled ? "-DRCT_NEW_ARCH_ENABLED=1 " : ""
+-        return " #{new_arch_flag}"
++        return " #{new_arch_flag} -DFOLLY_CFG_NO_COROUTINES=1"
+     end
+ 
+     def self.modify_flags_for_new_architecture(installer, is_new_arch_enabled)

@@ -1,6 +1,7 @@
 # OSX
 #
 .DS_Store
+.expo/
 
 # Xcode
 #
@@ -73,3 +74,28 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Expo (Continuous Native Generation)
+# /ios/
+# /android/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Authentication & Certificates
+*.p8
+*.cer
+*.mobileprovision
+AuthKey_*
+firebase-service-account.json
+gen-lang-client-*.json
+*.json.bak
+.env.local
+website/.env.local
+
+# Assets & Screenshots
+2688px/
+carelysis screenshot/
+logo/

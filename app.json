@@ -1,4 +1,85 @@
 {
-  "name": "Carelysis",
-  "displayName": "Carelysis"
+  "expo": {
+    "name": "Carelysis",
+    "slug": "carelysis",
+    "version": "1.0.1",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F8FAFC"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "newArchEnabled": true,
+      "supportsTablet": true,
+      "bundleIdentifier": "com.carelysis",
+      "entitlements": {
+        "aps-environment": "production"
+      },
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "fetch",
+          "remote-notification"
+        ],
+        "NSCameraUsageDescription": "Carelysis needs camera access to scan your food for AI analysis.",
+        "NSMicrophoneUsageDescription": "Carelysis uses the microphone for optional voice commands.",
+        "NSPhotoLibraryUsageDescription": "Carelysis needs access to your photos to let you upload food images for analysis.",
+        "NSHumanReadableCopyright": "2024 Carelysis. All rights reserved."
+      },
+      "config": {
+        "usesNonExemptEncryption": false
+      },
+      "googleServicesFile": "./GoogleService-Info.plist"
+    },
+    "developmentClient": {
+      "silentLaunch": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#F8FAFC"
+      },
+      "package": "com.carelysis",
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.CAMERA"
+      ],
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "useFrameworks": "static"
+          }
+        }
+      ],
+      "expo-asset",
+      "expo-font",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Allow Carelysis to use your location to help the AI identify local foods and ingredients."
+        }
+      ],
+      "@react-native-community/datetimepicker",
+      "expo-notifications"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ba4fa9a1-68b9-462f-9e16-c111fe6ca42b"
+      }
+    },
+    "owner": "jjtestref04"
+  }
 }

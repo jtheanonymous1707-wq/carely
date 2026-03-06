@@ -1,0 +1,127 @@
+import { ScoringModel } from '../types';
+
+export const SCORING_MODELS: ScoringModel[] = [
+    {
+        id: 'balanced',
+        name: 'Balanced Diet',
+        subtitle: 'A well-rounded approach to nutrition',
+        icon: '⚖️',
+        iconBgColor: '#E8F5E9',
+        isDefault: true,
+        scoringImpact: [
+            { label: 'All macros weighted equally', impact: 'Equal', color: '#4CAF50', type: 'bonus' },
+        ],
+        infoNote: 'Focuses on balanced intake of all macronutrients with moderate calorie targets.',
+    },
+    {
+        id: 'high-protein',
+        name: 'High Protein',
+        subtitle: 'Prioritizes protein for muscle building',
+        icon: '💪',
+        iconBgColor: '#E3F2FD',
+        scoringImpact: [
+            { label: 'High protein intake', impact: 'Bonus', color: '#2196F3', type: 'bonus' },
+            { label: 'Low protein intake', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+        ],
+        infoNote: 'Rewards higher protein intake and penalizes low protein consumption.',
+    },
+    {
+        id: 'low-carb',
+        name: 'Low Carb',
+        subtitle: 'Reduces carbohydrate intake',
+        icon: '🥗',
+        iconBgColor: '#FFF3E0',
+        scoringImpact: [
+            { label: 'Low carb intake', impact: 'Bonus', color: '#FF9800', type: 'bonus' },
+            { label: 'High carb intake', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+        ],
+        infoNote: 'Rewards lower carbohydrate consumption and penalizes high carb meals.',
+    },
+    {
+        id: 'keto',
+        name: 'Keto',
+        subtitle: 'Very low carb, high fat diet',
+        icon: '🥑',
+        iconBgColor: '#F3E5F5',
+        scoringImpact: [
+            { label: 'Very low carb intake', impact: 'Bonus', color: '#9C27B0', type: 'bonus' },
+            { label: 'High fat intake', impact: 'Bonus', color: '#9C27B0', type: 'bonus' },
+            { label: 'Any carb intake', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+        ],
+        infoNote: 'Strictly limits carbs and prioritizes healthy fat intake for ketosis.',
+    },
+    {
+        id: 'mediterranean',
+        name: 'Mediterranean',
+        subtitle: 'The gold standard for longevity',
+        icon: '🫒',
+        iconBgColor: '#E0F7FA',
+        scoringImpact: [
+            { label: 'Whole grains & healthy fats', impact: 'Bonus', color: '#00BCD4', type: 'bonus' },
+            { label: 'Process / red meat', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+            { label: 'Fruits & vegetables', impact: 'Bonus', color: '#4CAF50', type: 'bonus' },
+        ],
+        infoNote: 'Focuses on plant-based foods, healthy fats (olive oil), and moderate protein.',
+    },
+    {
+        id: 'intermittent-fasting',
+        name: 'Intermittent Fasting',
+        subtitle: 'Time-restricted eating focus',
+        icon: '⏰',
+        iconBgColor: '#FFF8E1',
+        scoringImpact: [
+            { label: 'Nutrient dense meals', impact: 'Bonus', color: '#FFC107', type: 'bonus' },
+            { label: 'Empty calories', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+            { label: 'Adequate protein per meal', impact: 'Bonus', color: '#2196F3', type: 'bonus' },
+        ],
+        infoNote: 'Focuses on meal quality during eating windows to maximize satiety.',
+    },
+    {
+        id: 'plant-based',
+        name: 'Plant-Based',
+        subtitle: 'Powered by plants',
+        icon: '🌱',
+        iconBgColor: '#F1F8E9',
+        scoringImpact: [
+            { label: 'High fiber intake', impact: 'Bonus', color: '#8BC34A', type: 'bonus' },
+            { label: 'Plant protein sources', impact: 'Bonus', color: '#4CAF50', type: 'bonus' },
+            { label: 'Saturated fat', impact: 'Penalty', color: '#FF9800', type: 'penalty' },
+        ],
+        infoNote: 'Rewards plant-derived foods and penalizes animal products/saturated fats.',
+    },
+    {
+        id: 'high-fiber',
+        name: 'High Fiber',
+        subtitle: 'Boost gut health',
+        icon: '🌾',
+        iconBgColor: '#FFF3E0',
+        scoringImpact: [
+            { label: 'Fiber > 30g', impact: 'Bonus', color: '#FF9800', type: 'bonus' },
+            { label: 'Whole grains / legumes', impact: 'Bonus', color: '#795548', type: 'bonus' },
+            { label: 'Low fiber processed food', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+        ],
+        infoNote: 'Heavily rewards fiber intake for optimal digestion and gut health.',
+    },
+    {
+        id: 'athlete',
+        name: 'Athlete / Performance',
+        subtitle: 'Fuel for training & recovery',
+        icon: '🏋️',
+        iconBgColor: '#E3F2FD',
+        scoringImpact: [
+            { label: 'High protein', impact: 'Bonus', color: '#2196F3', type: 'bonus' },
+            { label: 'Adequate carbs for fuel', impact: 'Bonus', color: '#FFC107', type: 'bonus' },
+            { label: 'Low calorie/undereating', impact: 'Penalty', color: '#F44336', type: 'penalty' },
+        ],
+        infoNote: 'Ensures sufficient fuel and building blocks for active lifestyles.',
+    },
+    {
+        id: 'custom',
+        name: 'Custom Diet Plan',
+        subtitle: 'Tailored to your specific goals & needs',
+        icon: '✨',
+        iconBgColor: '#F3E5F5',
+        scoringImpact: [], // Dynamic based on questionnaire
+        infoNote: 'A personalized plan based on your unique health profile.',
+    },
+];

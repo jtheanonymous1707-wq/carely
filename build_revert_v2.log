@@ -1,0 +1,5 @@
+› Skipping dev server
+Unexpected devicectl JSON version output from devicectl. Connecting to physical Apple devices may not work as expected.
+› Using --device 00008130-001474103A0A001C
+› Auto signing app using team(s): T83QAB77R8
+› Planning build

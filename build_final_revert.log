@@ -1,0 +1,176 @@
+- Installing CocoaPods...
+✔ Installed CocoaPods
+› Skipping dev server
+Unexpected devicectl JSON version output from devicectl. Connecting to physical Apple devices may not work as expected.
+› Using --device 00008130-001474103A0A001C
+› Auto signing app using team(s): T83QAB77R8
+› Planning build
+› Preparing Pods/leveldb-library-leveldb_Privacy » ResourceBundle-leveldb_Privacy-leveldb-library-Info.plist
+› Preparing Pods/gRPC-Core-grpc » ResourceBundle-grpc-gRPC-Core-Info.plist
+› Preparing Pods/gRPC-C++-grpcpp » ResourceBundle-grpcpp-gRPC-C++-Info.plist
+› Preparing Pods/gRPC-C++-gRPCCertificates-Cpp » ResourceBundle-gRPCCertificates-Cpp-gRPC-C++-Info.plist
+› Preparing Pods/abseil-xcprivacy » ResourceBundle-xcprivacy-abseil-Info.plist
+› Preparing Pods/BoringSSL-GRPC-openssl_grpc » ResourceBundle-openssl_grpc-BoringSSL-GRPC-Info.plist
+› Compiling @react-native-firebase/firestore Pods/gRPC-C++ » call_credentials.cc
+› Compiling @react-native-firebase/firestore Pods/gRPC-C++ » backend_metric_recorder.cc
+› Compiling @react-native-firebase/firestore Pods/gRPC-C++ » client_callback.cc
+› Compiling @react-native-firebase/firestore Pods/gRPC-C++ » async_generic_service.cc
+› Compiling @react-native-firebase/firestore Pods/gRPC-C++ » alarm.cc
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: module map file '/Users/jj/Downloads/carelysis/ios/Pods/Headers/Private/grpc/gRPC-Core.modulemap' not found (in target 'gRPC-C++' from project 'Pods')
+
+
+
+❌  error: Internal inconsistency error: never received target ended message for target ID '44' (in target 'react-native-worklets-core' from project 'Pods').
+
+
+    Run script build phase '[CP-User] [RNFB] Core Configuration' will be run during every build because it does not specify any outputs. To address this issue, either add output dependencies to the script phase, or configure it to run in every build by unchecking "Based on dependency analysis" in the script phase. (in target 'Carelysis' from project 'Carelysis')
+    Run script build phase '[CP-User] [Hermes] Replace Hermes for the right configuration, if needed' will be run during every build because it does not specify any outputs. To address this issue, either add output dependencies to the script phase, or configure it to run in every build by unchecking "Based on dependency analysis" in the script phase. (in target 'hermes-engine' from project 'Pods')

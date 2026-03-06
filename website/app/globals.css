@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme {
+    /* Premium Color Palette */
+    --color-primary: #1FBC9C;
+    --color-secondary: #0F766E; /* Darker emerald for depth */
+    --color-accent: #34D399; /* Bright emerald for highlights */
+    
+    --color-background: #0B0F19; /* Deep rich navy/black */
+    --color-surface: #131B2C; /* Slightly lighter surface */
+    --color-surface-hover: #1E293B; /* Hover state for cards */
+    
+    --color-text-primary: #F8FAFC;
+    --color-text-secondary: #94A3B8;
+
+    --font-sans: "Inter", system-ui, sans-serif;
+    --font-display: "Outfit", system-ui, sans-serif;
+}
+
+/* Base resets & utilities */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text-primary);
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+}
+
+/* Selection color override */
+::selection {
+    background-color: var(--color-primary);
+    color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+}
+
+/* Gradients */
+.text-gradient {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.bg-gradient-primary {
+    background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+/* Glassmorphism & UI Accents */
+.glass-card {
+    background: rgba(19, 27, 44, 0.6);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+.glow-teal {
+    box-shadow: 0 0 24px rgba(31, 188, 156, 0.3);
+}
+
+.glow-teal:hover {
+    box-shadow: 0 0 32px rgba(31, 188, 156, 0.5);
+}
+
+.glow-emerald {
+    box-shadow: 0 0 24px rgba(52, 211, 153, 0.3);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-surface-hover);
+    border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--color-secondary);
+}
+
+/* Animations built into utilities */
+.animate-fade-up {
+    animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.animate-fade-in {
+    animation: fadeIn 1s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes fadeUp {
+    0% {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* Decorative Blobs */
+.blob {
+    position: absolute;
+    filter: blur(90px);
+    z-index: 0;
+    border-radius: 50%;
+    animation: pulse 8s infinite alternate;
+}
+
+.blob-1 {
+    background: rgba(31, 188, 156, 0.15); /* Primary Teal */
+    width: 400px;
+    height: 400px;
+}
+
+.blob-2 {
+    background: rgba(52, 211, 153, 0.1); /* Accent Emerald */
+    width: 500px;
+    height: 500px;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1) translate(0, 0);
+    }
+    50% {
+        transform: scale(1.1) translate(20px, -20px);
+    }
+    100% {
+        transform: scale(0.95) translate(-20px, 20px);
+    }
+}
+
+/* Delay Helpers for staggered animations */
+.delay-100 { animation-delay: 100ms; }
+.delay-200 { animation-delay: 200ms; }
+.delay-300 { animation-delay: 300ms; }
+.delay-400 { animation-delay: 400ms; }
+.delay-500 { animation-delay: 500ms; }
+
+/* Content Section Prosa styling override for dark theme */
+.prose {
+    color: var(--color-text-secondary);
+}
+.prose h1, .prose h2, .prose h3, .prose h4 {
+    color: var(--color-text-primary);
+}
+.prose a {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+.prose a:hover {
+    text-decoration: underline;
+}
+.prose strong {
+    color: var(--color-text-primary);
+}

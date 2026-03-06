@@ -1,0 +1,9 @@
+node_modules/
+.expo/
+ios/
+android/
+dist/
+web-build/
+*.config.js
+*.json
+website/

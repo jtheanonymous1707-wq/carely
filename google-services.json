@@ -1,0 +1,48 @@
+{
+    "project_info": {
+        "project_number": "907692197277",
+        "project_id": "carelysis-mobile-app",
+        "storage_bucket": "carelysis-mobile-app.firebasestorage.app"
+    },
+    "client": [
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:907692197277:android:f0adece8d9039cd9969b74",
+                "android_client_info": {
+                    "package_name": "com.carelysis"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAv_CJ9ROT12rVhulWluo_6hsBuH-A2U88"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        },
+        {
+            "client_info": {
+                "mobilesdk_app_id": "1:907692197277:android:a7c08585641c0829969b74",
+                "android_client_info": {
+                    "package_name": "com.carelysis.mobile"
+                }
+            },
+            "oauth_client": [],
+            "api_key": [
+                {
+                    "current_key": "AIzaSyAv_CJ9ROT12rVhulWluo_6hsBuH-A2U88"
+                }
+            ],
+            "services": {
+                "appinvite_service": {
+                    "other_platform_oauth_client": []
+                }
+            }
+        }
+    ],
+    "configuration_version": "1"
+}
